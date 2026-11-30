@@ -1,2 +1,0 @@
-# AuracivilLab
-webpage
